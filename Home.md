@@ -22,7 +22,7 @@ Clonar el repositorio dummy http://github.com/egrosclaude/NOMBRE
 - Producción de apuntes facilitada por la organización de las clases. Un script extrae y reorganiza el texto de cada presentación en un PDF apunte. 
 - Programabilidad de todo. Al partir de un formato de texto se puede escriptear la generación de los slides, las animaciones, las actividades interactivas, incluir simulaciones programáticas de lo que venga, etc. 
     - Ejemplos de programabilidad
-          - https://egrosclaude.github.io/IC2017/TextoYMultimedia.html#/19 y siguiente
+         - https://egrosclaude.github.io/IC2017/TextoYMultimedia.html#/19 y siguiente
 
 ## Áreas por donde creo que hay que empezar por mejorar
 
