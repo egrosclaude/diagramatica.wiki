@@ -15,8 +15,15 @@ Clonar el repositorio dummy http://github.com/egrosclaude/NOMBRE
          - https://egrosclaude.github.io/IC2017/SistemasDeNumeraci%C3%B3n.html#/28
          - https://egrosclaude.github.io/IC2017/SistemasOperativos.html#/41
 - Reúne texto y presentación en un solo documento. Pulsando "V" se intercambia modo apunte/modo presentación. Aprovecha la tendencia de los alumnos a leer sólo las transparencias, poniendo la totalidad del texto en el único material que aparentemente consideran digno de estudiar.
-- Dos mecanismos para soportar accesibilidad para disminuidos visuales. Por un lado es MUY FACIL agregar audio grabado del natural y reproducirlo automáticamente, con lo cual rápidamente se produce una clase en formato video. Por otro lado, HTML5 ofrece voces y locución automática en principio muy buenas, pero la característica es bastante nueva, parece inestable, en el mejor de los casos la cobertura de los browsers es parcial, y mi experimentación con esto es limitada. Así que es un área para avanzar y ver.
-     - Ejemplos de audio 
+- Dos mecanismos para soportar accesibilidad para disminuidos visuales. 
+    - Por un lado es MUY FACIL agregar audio grabado del natural y reproducirlo automáticamente, con lo cual rápidamente se produce una clase en formato video. 
+    - Por otro lado, HTML5 ofrece voces y locución automática en principio muy buenas, pero la característica:
+        - es bastante nueva, 
+        - parece inestable, 
+        - la cobertura de los browsers es parcial
+        - mi experimentación con esto es limitada. 
+      Así que es un área para avanzar cuidadosamente y ver qué pasa.
+    - Ejemplos de audio 
           - https://egrosclaude.github.io/IC2017/SistemasDeC%C3%B3mputo.html - audio grabado
           - https://egrosclaude.github.io/IC2017/Software.html - audio sintético
 - Producción de apuntes facilitada por la organización de las clases. Un script extrae y reorganiza el texto de cada presentación en un PDF apunte. 
@@ -33,3 +40,8 @@ Clonar el repositorio dummy http://github.com/egrosclaude/NOMBRE
 El emprendimiento cuenta con el guiño de la oficina de Accesibilidad, que me propuso (justo cuando iba a abrir la boca para pedirlo) poner unos pesos para pagar a alguien que le metiera desarrollo.
 
 Después vi que existe un tal grupo Euclides que podría meter cuchara: http://euclides.uncoma.edu.ar/
+
+
+## TODOs
+
+- Estudiar costo/beneficio de un [plugin de Markdown diferente](https://www.npmjs.com/browse/keyword/markdown-it-plugin)
