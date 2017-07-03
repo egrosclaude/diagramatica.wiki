@@ -4,6 +4,7 @@
 + Compatible con móviles
 + Área encapsulable en un div o algún elemento sujeto a las restricciones de tamaño, etc. provenientes de reveal
 + Integre fácilmente los eventos provenientes de reveal (cambio de slide, cambio de fragmento)
++ Deseable provea algún nivel de composición como notebook, carousel...
 
 # Reviews
 * http://www.gajotres.net/top-7-mobile-application-html5-frameworks
