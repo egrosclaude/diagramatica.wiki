@@ -1,4 +1,4 @@
-Seleccionar un widget toolkit que permita agregar fácilmente a las slides de reveal una interfaz para los laboratorios.
+**Seleccionar un widget toolkit que permita agregar fácilmente a las slides de reveal una interfaz para los laboratorios.**
 
 + Mínimas dependencias posibles, ideal ninguna salvo HTML5+JS+CSS
 + Compatible con móviles
