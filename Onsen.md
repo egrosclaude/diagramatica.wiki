@@ -1,4 +1,5 @@
 * [Onsen UI](https://onsen.io/v2/api/js/) ofrece arquitectura de páginas y widgets para móviles
-     * [Onsen puro](http://egrosclaude.github.io/diagramatica/onsen2.html)
-* Problema con el widget carousel: toma pantalla completa y oculta títulos de reveal:
+* Widget carousel
+     * [Demo en onsen puro](http://egrosclaude.github.io/diagramatica/onsen2.html)
+     * Problema con el widget carousel: toma pantalla completa y oculta títulos de reveal:
      * [Demo de integración](https://egrosclaude.github.io/IC2017/onsen.html)
