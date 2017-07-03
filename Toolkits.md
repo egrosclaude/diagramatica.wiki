@@ -2,6 +2,12 @@
 * http://www.gajotres.net/top-7-mobile-application-html5-frameworks
 * https://colorlib.com/wp/html5-frameworks/
 
+# JQuery
+* Lento, pesado, feo, en abandono
+
+# Bootstrap
+* Requiere JQuery
+
 # Topcoat
 * [Topcoat](http://topcoat.io/topcoat/)
 
