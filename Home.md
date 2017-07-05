@@ -24,8 +24,8 @@ Clonar el repositorio dummy http://github.com/egrosclaude/NOMBRE
         - mi experimentación con esto es limitada. 
       Así que es un área para avanzar cuidadosamente y ver qué pasa.
     - Ejemplos de audio 
-          - https://egrosclaude.github.io/IC2017/SistemasDeC%C3%B3mputo.html - audio grabado
-          - https://egrosclaude.github.io/IC2017/Software.html - audio sintético
+        - https://egrosclaude.github.io/IC2017/SistemasDeC%C3%B3mputo.html (audio grabado)
+        - https://egrosclaude.github.io/IC2017/Software.html (audio sintético)
 - Producción de apuntes facilitada por la organización de las clases. Un script extrae y reorganiza el texto de cada presentación en un PDF apunte. 
 - Programabilidad de todo. Al partir de un formato de texto se puede escriptear la generación de los slides, las animaciones, las actividades interactivas, incluir simulaciones programáticas de lo que venga, etc. 
     - Ejemplos de programabilidad
